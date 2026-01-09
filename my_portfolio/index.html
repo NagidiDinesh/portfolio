@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NAGIDI DINESH | Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div id="scroll-indicator"></div>
+
+<nav class="navbar">
+    <div class="logo">*NAGIDI DINESH*</div>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-item active">Home</a></li>
+        <li><a href="#about" class="nav-item">About</a></li>
+        <li><a href="#education" class="nav-item">Education</a></li>
+        <li><a href="#skills" class="nav-item">Skills</a></li>
+        <li><a href="#projects" class="nav-item">Projects</a></li>
+        <li><a href="#resume" class="nav-item">Resume</a></li>
+        <li><a href="#contact" class="nav-item">Contact</a></li>
+        
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="home section">
+    <div class="home-container">
+
+        <div class="home-content">
+            <h1>Hi, I'm <span>NAGIDI DINESH</span></h1>
+            <h2>Developer</h2>
+            <p>Building clean, modern, and responsive websites.</p>
+
+            <div class="home-socials">
+                <a href="https://www.instagram.com/dineshnagidi05/?next=%2F&hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/NagidiDinesh" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/nagidi-dinesh-21b625355/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+
+        <div class="home-image">
+            <img src="assets\images\WhatsApp Image 2026-01-09 at 11.51.33 AM.jpeg" alt="NAGIDI DINESH">
+        </div>
+
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-container">
+        <div class="about-image">
+            <img src="assets/images/img1.jpg" alt="Profile Photo">
+        </div>
+
+        <div class="about-content">
+            <p>
+                I am Nagidi Dinesh,<br> The B.Tech student currently pursuing my degree in Artificial Intelligence and Machine Learning (AIML),<br>. I have a strong interest in building intelligent systems and developing modern web applications.,<br>
+            </p>
+            <p>
+                <br>I possess working knowledge of Python, HTML, CSS, and JavaScript, along with a foundational understanding of Java.<br> I have hands-on experience with machine learning and AI-based projects, where I applied core concepts such as data preprocessing, model training, and evaluation.<br>
+            </p>
+            <p>
+                <br>Additionally, I am familiar with AI prompt engineering, enabling me to effectively design prompts for AI-driven applications and tools.<br> I am continuously improving my technical skills and exploring new technologies related to AI, machine learning, and full-stack development.<br>
+            </p>
+            <p>
+                <br>I am passionate about problem-solving, learning emerging technologies, and applying my knowledge to real-world projects.<br>
+            </p>
+        </div>
+    </div>
+
+
+</section>
+
+<div class="divider"></div>
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-container">
+        <div class="education-cards">
+
+            <div class="education-card">
+                <h2>B.Tech</h2>
+                <h3>NRI Institute of Technology</h3>
+                <p>Artificial Intelligence and Machine Learning</p>
+                <span>2024 – 2027</span>
+            </div>
+
+            <div class="education-card">
+                <h2>Diploma</h2>
+                <h3>Chebrolu Engineering College</h3>
+                <p>Computer Science and Engineering</p>
+                <span>2021 – 2024</span>
+            </div>
+
+            <div class="education-card">
+                <h2>10th Standard</h2>
+                <h3>Rama Krishna English Medium High School</h3>
+                <p>SSC</p>
+                <span>2019 – 2020</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<div class="divider"></div>
+
+<!-- SKILLS -->
+<section id="skills" class="section dark">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill-card">
+            <h3>Technical Skills</h3>
+            <ul>
+                <li data-level="90%" style="--level:90%">HTML5</li>
+                <li data-level="85%" style="--level:85%">CSS3</li>
+                <li data-level="80%" style="--level:80%">JavaScript</li>
+                <li data-level="75%" style="--level:75%">Git & GitHub</li>
+
+            </ul>
+        </div>
+
+        <div class="skill-card">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Problem Solving</li>
+                <li>Communication</li>
+                <li>Teamwork</li>
+                <li>Time Management</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-container">
+
+        <div class="project-card" onclick="openModal(
+            'NASA Expo Planets',
+            'Frontend project using HTML, CSS, and JavaScript. Backend built using Python Flask.',
+            'https://github.com/NagidiDinesh/EXPO-PLANETS'
+        )">
+            <img src="assets/images/space.jpg" alt="Project 1">
+            <div class="project-info">
+                <h3>NASA Expo Planets</h3>
+                <p>
+                    Frontend using HTML, CSS, and JavaScript<br>
+                    Backend using Python Flask
+                </p>
+            </div>
+        </div>
+
+        <div class="project-card" onclick="openModal(
+            'AI-Powered Internal Docs Q&A Agent System',
+            'AI-based system for querying internal documents using NLP and LLMs.',
+            'https://github.com/NagidiDinesh/AI-Powered-Internal-Docs-Q-A-Agent-System'
+        )">
+            <img src="assets/images/AI-Powered-Internal-Docs-Q-A-Agent-System.jpg" alt="Project 2">
+            <div class="project-info">
+                <h3>AI-Powered Internal Docs Q&A Agent System</h3>
+                <p>
+                    Frontend using HTML, CSS, and JavaScript<br>
+                    Backend using Python Flask & OpenAI API
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SEE MORE PROJECTS BUTTON -->
+    <div style="margin-top: 40px; text-align: center;">
+        <a href="https://github.com/NagidiDinesh"
+           target="_blank"
+           class="btn">
+            See More Projects
+        </a>
+    </div>
+
+</section>
+
+
+
+<!-- RESUME -->
+<section id="resume" class="section dark">
+    <h2 class="section-title">Resume</h2>
+    <a href="resume/resume.pdf" class="btn" download>Download Resume</a>
+</section>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2 class="section-title">Contact</h2>
+
+    <!-- Contact Info -->
+    <div class="contact-info">
+        <p>
+            <i class="fas fa-envelope"></i>
+            <strong>Email:</strong>
+            <a href="mailto:dineshnagidi05@gmail.com">dineshnagidi05@gmail.com</a>
+        </p>
+
+        <p>
+            <i class="fas fa-phone"></i>
+            <strong>Phone:</strong>
+            <a href="tel:+918367647840">+91 83676 47840</a>
+        </p>
+    </div>
+
+    <!-- Contact Form -->
+    <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+        <input type="hidden" name="access_key" value="53210c50-28fd-4660-9ac0-7822925a32f0">
+        <input type="text" placeholder="Your Name" name ="name" required>
+        <input type="email" placeholder="Your Email" name="email" required>
+        <textarea rows="5" placeholder="Your Message" name="message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+    
+
+    <!-- Logo-based Contact Buttons -->
+    <div class="contact-links">
+        <a href="mailto:dineshnagidi05@gmail.com" title="Email">
+            <i class="fas fa-envelope"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/nagidi-dinesh-21b625355/" target="_blank" title="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+        </a>
+
+        <a href="https://github.com/NagidiDinesh" target="_blank" title="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+
+        <a href="https://www.instagram.com/dineshnagidi05/?next=%2F&hl=en" target="_blank" title="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://twitter.com/yourusername" target="_blank" title="Twitter">
+            <i class="fab fa-twitter"></i>
+        </a>
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 NAGIDI DINESH</p>
+</footer>
+
+<button id="backToTop">↑</button>
+
+<div id="project-modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-desc"></p>
+    </div>
+</div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
